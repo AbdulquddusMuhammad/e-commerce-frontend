@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+* {
+  /* margin: 0; */
+  box-sizing: border-box;
+  /* outline: 1px solid red; */
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: poppins;
+}
