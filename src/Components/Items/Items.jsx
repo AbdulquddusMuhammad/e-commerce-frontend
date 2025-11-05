@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 const items = (props) => {
   return (
-    <div className="_item_ w-[20vw] hover:scale-[1.05] duration-500">
+    <div className="_item_ w-[45vw] md:w-[20vw] hover:scale-[1.05] duration-500">
       <Link to={`/product/${props.id}`}>
         <img onClick={scrollTo(0, 0)} src={props.image} className="rounded-[1rem]" alt="" />
       </Link>

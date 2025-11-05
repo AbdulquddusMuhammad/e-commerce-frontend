@@ -6,12 +6,12 @@ import WhatsApptIcn from "../Assets/whatsapp_icon.png";
 
 const Footer = () => {
   return (
-    <div className="_footer_ flex flex-col justify-center items-center gap-[50px] mt-[100px]">
+    <div className="_footer_ grid md:flex flex-row md:flex-col justify-center items-center gap-[50px] mt-[100px]">
       <div className="footer_logo flex items-center gap-[20px]">
         <img src={footerLogo} alt="" />
         <p className="text-[#383838] text-[46px] font-bold">SHOPPER</p>
       </div>
-      <ul className="footer_links flex list-none gap-[50px] text-[#252525] text-[20px] [&>li]:cursor-pointer">
+      <ul className="footer_links flex flex-col md:flex-row list-none gap-[50px] text-[#252525] text-[20px] [&>li]:cursor-pointer">
         <li>Company</li>
         <li>Products</li>
         <li>Offices</li>
